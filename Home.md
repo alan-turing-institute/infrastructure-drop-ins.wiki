@@ -1,6 +1,6 @@
 Welcome to the core-capabilities-drop-in wiki!
 
-For our schedule, please visit 
+For our schedule, please visit [this page in our wiki](https://github.com/alan-turing-institute/core-capabilities-drop-in/wiki/Schedule).
 
 The Turing's Core Capabilities Drop-in sessions are led by three teams at the Turing:
 - [Research Engineering Group (REG)](https://www.turing.ac.uk/work-turing/research/research-engineering-group)
