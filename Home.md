@@ -3,13 +3,15 @@ Welcome to the core-capabilities-drop-in wiki!
 For our schedule, please visit [this page in our wiki](https://github.com/alan-turing-institute/core-capabilities-drop-in/wiki/Schedule).
 
 The Turing's Core Capabilities Drop-in sessions are led by three teams at the Turing:
+- [Data Wrangling Team](https://www.turing.ac.uk/research/data-for-research)
 - [Research Engineering Group (REG)](https://www.turing.ac.uk/work-turing/research/research-engineering-group)
 - [Tools, Practices and Systems (TPS)](https://www.turing.ac.uk/research/research-programmes/tools-practices-and-systems)
-- [Data Wrangling Team](https://www.turing.ac.uk/research/data-for-research)
 
 Each team has their own expertise and below we provide a few examples of what we may be able to help out with and with a few examples of what problems people have come with in the past.
 
 If what you're looking to get help on isn't on this list, do still feel free come along anyway and we'll see what we can do! 
+
+## What the Data Wrangling team can help with
 
 ## What REG can help with
 
@@ -35,5 +37,3 @@ If what you're looking to get help on isn't on this list, do still feel free com
      * HPC performance (parallellism, libraries, compilers)
 
 ## What TPS can help with
-
-## What the Data Wrangling team can help with
