@@ -37,3 +37,23 @@ If what you're looking to get help on isn't on this list, do still feel free com
      * HPC performance (parallellism, libraries, compilers)
 
 ## What TPS can help with
+
+- Open Science
+   * Open and FAIR data
+   * Working open source 
+   * Open publishing/Open access
+   * Open methods
+   * Reproducibility 
+- Community Building
+   * Community engagement
+   * Stakeholder strategy
+   * Community communications
+   * Event planning and facilitation
+   * Embedding EDIA  
+- Citizen science
+- Ethics and responsible research and innovation
+- Project management 
+- Research skills
+  * Academic writing
+  * Writing for wider audiences 
+
