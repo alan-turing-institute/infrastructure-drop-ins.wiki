@@ -16,7 +16,7 @@
 | Wednesday 22 May 2024 | 14:00-16:00 | | Zoom |
 | Tuesday 28 May 2024 | 14:00-16:00 | Arielle Bennett (PM) | Zoom |
 | Wednesday 29 May 2024 | 14:00-16:00 | | Zoom |
-| Tuesday 04 June 2024 | 14:00-16:00 |  | Zoom|
+| Tuesday 04 June 2024 | 14:00-16:00 | Dan Delbarre (Data Wrangler) | Zoom|
 | Wednesday 05 June 2024 | 14:00-16:00 |  | Zoom|
 | Tuesday 11 June 2024 | 14:00-16:00 | Kalle Westerling (RAM) | Zoom|
 | Wednesday 12 June 2024 | 14:00-16:00 |  | Zoom|
