@@ -6,7 +6,7 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | - | - | - | - |
 | Tuesday 7th May 2024 | 14:00-16:00 | Fede (REG), Emma Karoune (RCM) | Zoom |
 | Wednesday 8th May 2024 | 14:00-16:00 | Ryan (REG) | Zoom|
-| Tuesday 14 May 2024 | 14:00-16:00 | Fede (REG),Jen Ding (RAM)| Zoom |
+| Tuesday 14 May 2024 | 14:00-16:00 | Fede (REG), Jen Ding (RAM)| Zoom |
 | Wednesday 15 May 2024 | 14:00-16:00 | | Zoom |
 | Tuesday 21 May 2024 | 14:00-16:00 | Cassandra Gould Van Praag (RCM) | Zoom|
 | Wednesday 22 May 2024 | 14:00-16:00 | | Zoom |
