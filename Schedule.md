@@ -1,4 +1,4 @@
-**TODO: set up Mathison page with Zoom link**
+Read about [the people](https://github.com/alan-turing-institute/infrastructure-drop-ins/wiki/People) who will be available at each session.
 
 | Date | Time | Who | Where |
 | - | - | - | - |
