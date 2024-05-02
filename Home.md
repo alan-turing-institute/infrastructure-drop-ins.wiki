@@ -1,6 +1,6 @@
-Welcome to the S&I Infrastructure Drop-in wiki!
+Welcome to the Infrastructure Drop-in wiki!
 
-For our schedule, please visit [this page in our wiki](https://github.com/alan-turing-institute/core-capabilities-drop-in/wiki/Schedule).
+For our schedule, please visit [this page in our wiki](https://github.com/alan-turing-institute/infrastructure-drop-ins/wiki/Schedule).
 
 The Drop-in sessions are currently led by three teams at the Turing:
 - [Data Wrangling Team](https://www.turing.ac.uk/research/data-for-research)
