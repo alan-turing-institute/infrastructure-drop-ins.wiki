@@ -1,4 +1,6 @@
-Read about [the people](https://github.com/alan-turing-institute/infrastructure-drop-ins/wiki/People) who will be available at each session.
+The drop-ins are hybrid, depending on who is available on each day, we'll be either on Zoom (you can find the link on Mathison) or in the office in the kitchen area on the 1st floor.
+
+To know more about us, read about [the people](https://github.com/alan-turing-institute/infrastructure-drop-ins/wiki/People) who will be available at each session.
 
 | Date | Time | Who | Where |
 | - | - | - | - |
