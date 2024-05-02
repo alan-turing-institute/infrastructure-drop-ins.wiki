@@ -2,14 +2,8 @@
 
 | Date | Time | Who | Where |
 | - | - | - | - |
-| Tuesday 16th April 2024 | 14:00-16:00 | Fede, Ryan | Zoom |
-| Wednesday 17th April 2024 | 14:00-16:00 | Iain | Zoom |
-| Tuesday 23th April 2024 | 14:00-16:00 | Fede | Zoom |
-| Wednesday 24th April 2024 | 14:00-16:00 | Iain | Zoom |
-| Tuesday 30th April 2024 | 14:00-16:00 | Fede | Zoom |
-| Wednesday 1st May 2024 | 14:00-16:00 | Iain, Ryan | Zoom |
-| Tuesday 7th May 2024 | 14:00-16:00 | Fede, Emma Karoune (RCM) | Zoom |
-| Wednesday 8th May 2024 | 14:00-16:00 |  | Zoom|
+| Tuesday 7th May 2024 | 14:00-16:00 | Fede (REG), Emma Karoune (RCM) | Zoom |
+| Wednesday 8th May 2024 | 14:00-16:00 | Ryan (REG) | Zoom|
 | Tuesday 14 May 2024 | 14:00-16:00 | Jen Ding (RAM)| Zoom |
 | Wednesday 15 May 2024 | 14:00-16:00 | | Zoom |
 | Tuesday 21 May 2024 | 14:00-16:00 | Cassandra Gould Van Praag (RCM) | Zoom|
