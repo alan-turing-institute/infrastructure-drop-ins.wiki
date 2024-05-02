@@ -1,16 +1,16 @@
 # List of people 
 
 ## REG
-- [Iain](https://www.turing.ac.uk/people/research-engineering/iain-stenson)
+- [Iain Stenson](https://www.turing.ac.uk/people/research-engineering/iain-stenson)
     - Iain is a Senior RSE in REG and the Research Computing sub-team.
     - He's particularly interested in helping people to make the most of Azure.
     - He mostly writes in Python but will have a go at any programming language.
     - You might want to get in touch with him if your code runs too slowly or you're looking to automate something on Azure or with GitHub Actions.
-- [Fede](https://www.turing.ac.uk/people/researchers/federico-nanni)
+- [Fede Nanni](https://www.turing.ac.uk/people/researchers/federico-nanni)
     - Fede is a Senior RDS in REG and the Foundational AI sub-team. Together with Ryan, he organises the [Foundation Models reading group](https://github.com/alan-turing-institute/foundation-models-reading-group) at the Turing.
     - He's particularly interested in helping people brainstorming research projects with a data science component (in any domain) and in moving them from initial ideas to implementations.
     - He has a background in Natural Language Processing and Information Retrieval, with specific focus on their applications in Digital Humanities and Computational Social Science.
-- [Ryan](https://www.turing.ac.uk/people/research-engineering/ryan-chan)
+- [Ryan Chan](https://www.turing.ac.uk/people/research-engineering/ryan-chan)
     - Ryan is an RSE in REG and the Foundational AI sub-team.
     - He mostly writes in Python but has experience with Julia and R too.
     - He's particularly interested in machine learning problems and NLP and runs the [Foundation Models reading group](https://github.com/alan-turing-institute/foundation-models-reading-group) at the Turing with Fede.
