@@ -1,8 +1,8 @@
-Welcome to the core-capabilities-drop-in wiki!
+Welcome to the S&I Infrastructure Drop-in wiki!
 
 For our schedule, please visit [this page in our wiki](https://github.com/alan-turing-institute/core-capabilities-drop-in/wiki/Schedule).
 
-The Turing's Core Capabilities Drop-in sessions are led by three teams at the Turing:
+The Drop-in sessions are currently led by three teams at the Turing:
 - [Data Wrangling Team](https://www.turing.ac.uk/research/data-for-research)
 - [Research Engineering Group (REG)](https://www.turing.ac.uk/work-turing/research/research-engineering-group)
 - [Tools, Practices and Systems (TPS)](https://www.turing.ac.uk/research/research-programmes/tools-practices-and-systems)
