@@ -43,3 +43,8 @@
 
 
 ## Data Wrangling
+* [Daniel Delbarre](https://www.turing.ac.uk/people/researchers/daniel-delbarre)
+    * Dan is a data wrangler who has worked on preparing data for a number of health projects, and has more recently started working on environmental projects.
+    * He has practical experience on integrating datasets, structuring data, and dealing with data quality issues.
+    * He is also interested in approaches to de-identifing data so that it can be used in research.
+    * Dan has also spent a lot of time working with MRI data.
