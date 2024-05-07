@@ -13,6 +13,23 @@ Each team has their own expertise and below we provide a few examples of what we
 If what you're looking to get help on isn't on this list, do still feel free come along anyway and we'll see what we can do! 
 
 ## What the Data Wrangling team can help with
+- Best practices for structuring and organising data, including:
+    * How to restructure data
+    * Adopting and developing data standards
+    * Advantages and disadvantages of using different formats and filetypes
+    * Cleaning data
+- Approaches to developing trustworthy datasets, including:
+    * Capturing and recording metadata
+    * Producing effective data documentation
+- Data versioning for reproducibility
+- Assessing data quality issues and how to deal with them
+- Integrating data from multiple sources, including:
+    * Data linkage
+    * Standardisation
+    * Harmonisation
+- Considering security and safety issues around data, and how to make datasets safer
+    * Including applying pseudonymisation and anonymisation
+- How to prepare your data for sharing with collaborators and the research community
 
 ## What PMU can help with
 
