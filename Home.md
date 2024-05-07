@@ -4,6 +4,7 @@ For our schedule, please visit [this page in our wiki](https://github.com/alan-t
 
 The Drop-in sessions are currently led by three teams at the Turing:
 - [Data Wrangling Team](https://www.turing.ac.uk/research/data-for-research)
+- [Programme Management Unit (PMU)]()
 - [Research Engineering Group (REG)](https://www.turing.ac.uk/work-turing/research/research-engineering-group)
 - [Tools, Practices and Systems (TPS)](https://www.turing.ac.uk/research/research-programmes/tools-practices-and-systems)
 
@@ -12,6 +13,8 @@ Each team has their own expertise and below we provide a few examples of what we
 If what you're looking to get help on isn't on this list, do still feel free come along anyway and we'll see what we can do! 
 
 ## What the Data Wrangling team can help with
+
+## What PMU can help with
 
 ## What REG can help with
 
