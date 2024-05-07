@@ -14,7 +14,7 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | Wednesday 22 May 2024 | 14:00-16:00 | | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 28 May 2024 | 14:00-16:00 | Arielle Bennett (PM), Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 29 May 2024 | 14:00-16:00 | | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 04 June 2024 | 14:00-16:00 | Dan Delbarre (Data Wrangler), Fede Nanni (REG) | Zoom|
+| Tuesday 04 June 2024 | 14:00-16:00 | Dan Delbarre (Data Wrangler), Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 05 June 2024 | 14:00-16:00 |  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 11 June 2024 | 14:00-16:00 | Fede Nanni (REG), Kalle Westerling (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 12 June 2024 | 14:00-16:00 |  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
