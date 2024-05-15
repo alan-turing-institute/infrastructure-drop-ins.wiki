@@ -48,3 +48,10 @@
     * He has practical experience on integrating datasets, structuring data, and dealing with data quality issues.
     * He is also interested in approaches to de-identifing data so that it can be used in research.
     * Dan has also spent a lot of time working with MRI data.
+
+* [Rachael Stickland](https://www.turing.ac.uk/people/researchers/rachael-stickland)
+    * Rachael has worked as a Data Wrangler at the Turing since Sept 2022, mostly working with tabular electronic health records
+    * She has experience with using metadata and synthetic datasets to speed up research workflows
+    * She is actively using Python, R and SQL, as well as version control systems like git, GitLab and GitHub
+    * Rachael also works as an Independent Scientific Advisor for BridgeAI (https://iuk.ktn-uk.org/programme/bridgeai/)
+    * Rachael did a PhD & Postdoc in Neuroimaging and is always happy to talk about this topic and these kinds of datasets
