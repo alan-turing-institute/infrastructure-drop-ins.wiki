@@ -21,7 +21,7 @@ If what you're looking to get help on isn't on this list, do still feel free com
 - Approaches to developing trustworthy datasets, including:
     * Capturing and recording metadata
     * Producing effective data documentation
-- Data versioning for reproducibility
+- Data and code versioning for reproducibility
 - Assessing data quality issues and how to deal with them
 - Integrating data from multiple sources, including:
     * Data linkage
@@ -30,6 +30,7 @@ If what you're looking to get help on isn't on this list, do still feel free com
 - Considering security and safety issues around data, and how to make datasets safer
     * Including applying pseudonymisation and anonymisation
 - How to prepare your data for sharing with collaborators and the research community
+- General coding tips (e.g., Python, R, SQL) and best practices
 
 ## What PMU can help with
 
