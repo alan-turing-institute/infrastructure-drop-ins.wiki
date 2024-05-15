@@ -6,10 +6,6 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 
 | Date | Time | Who | Where |
 | - | - | - | - |
-| Tuesday 7th May 2024 | 14:00-16:00 | Emma Karoune (RCM), Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 8th May 2024 | 14:00-16:00 | Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 14 May 2024 | 14:00-16:00 | Fede Nanni (REG), Jen Ding (RAM)| [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 15 May 2024 | 14:00-16:00 | Iain Stenson (REG), Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 21 May 2024 | 14:00-16:00 | Cassandra Gould Van Praag (RCM), Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 22 May 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 28 May 2024 | 14:00-16:00 | Arielle Bennett (PM), Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
