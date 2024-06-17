@@ -6,7 +6,6 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 
 | Date | Time | Who | Where |
 | - | - | - | - |
-| Wednesday 05 June 2024 | 14:00-16:00 | Iain Stenson (REG), Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 18 June 2024 | 14:00-16:00 | Chris Burr (Trustworthy systems), Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 19 June 2024 | 14:00-16:00 | Rachael Stickland (Data wrangler), Sophie Arana (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 25 June 2024 | 14:00-16:00 | Fede Nanni (REG), Kalle Westerling (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
