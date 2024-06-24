@@ -7,7 +7,7 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | Date | Time | Who | Where |
 | - | - | - | - |
 | Tuesday 25 June 2024 | 14:00-16:00 | Fede Nanni (REG), Kalle Westerling (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 26 June 2024 | 14:00-16:00 | Iain Stenson (REG), Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Wednesday 26 June 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 02 July 2024 | 14:00-16:00 | Fede Nanni (REG), Georgia Aitkenhead (Citizen science) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 03 July 2024 | 14:00-16:00 | Lynge Lauritsen (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 09 July 2024 | 14:00-16:00 | Alexandra Araujo Alvarez (RCM), Fede Nanni (REG)  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
