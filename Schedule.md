@@ -10,7 +10,7 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | Wednesday 03 July 2024 | 14:00-16:00 | Lynge Lauritsen (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 09 July 2024 | 14:00-16:00 | Alexandra Araujo Alvarez (RCM), Fede Nanni (REG)  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 10 July 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 16 July 2024 | 14:00-16:00 | Cassandra Gould Van Praag (RCM), Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 16 July 2024 | 14:00-16:00 | Cassandra Gould van Praag (RCM), Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 17 July 2024 | 14:00-16:00 | Mahwish Mohammad (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 23 July 2024 | 14:00-16:00 | Fede Nanni (REG), Vicky Hellon (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 24 July 2024 | 14:00-16:00 | | [Zoom](https://mathison.turing.ac.uk/page/3262) |
