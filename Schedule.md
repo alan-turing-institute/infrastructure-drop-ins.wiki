@@ -27,15 +27,15 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | Tuesday 24 Sept 2024 | 14:00-16:00 | Ryan Chan (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 25 Sept 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 1 October 2024 | 14:00-16:00 | Alexandra Araujo Alvarez (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 2 October | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Wednesday 2 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 8 October 2024 | 14:00-16:00 | TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 9 October | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Wednesday 9 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 15 October 2024 | 14:00-16:00 | Anne Lee Steele (RCM)  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 16 October | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Wednesday 16 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 22 October 2024 | 14:00-16:00 | Jen Ding (RAM)  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 23 October | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Wednesday 23 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 29 October 2024 | 14:00-16:00 | Cassandra Gould Van Praag (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 30 October | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Wednesday 30 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 
 
 
