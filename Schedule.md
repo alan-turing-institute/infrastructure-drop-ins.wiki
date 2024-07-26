@@ -12,19 +12,19 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | Wednesday 31 July 2024 | 14:00-16:00 | Christos Vlahos (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 6 Aug 2024 | 14:00-16:00 | Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 7 Aug 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 13 Aug 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 13 Aug 2024 | 14:00-16:00 | Ryan Chan (REG), Rachael Stickland (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 14 Aug 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 20 Aug 2024 | 14:00-16:00 | Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 21 Aug 2024 | 14:00-16:00 | Ryan Chan, Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 27 Aug 2024 | 14:00-16:00 | Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 27 Aug 2024 | 14:00-16:00 | Fede Nanni (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 28 Aug 2024 | 14:00-16:00 | Ryan Chan, Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 3 Sept 2024 | 14:00-16:00 | Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 4 Sept 2024 | 14:00-16:00 | Ryan Chan, Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 10 Sept 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 10 Sept 2024 | 14:00-16:00 | Ryan Chan (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 11 Sept 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 17 Sept 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 18 Sept 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 24 Sept 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 24 Sept 2024 | 14:00-16:00 | Ryan Chan (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 25 Sept 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 
 
