@@ -8,7 +8,7 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | - | - | - | - |
 | Tuesday 23 July 2024 | 14:00-16:00 | Fede Nanni (REG), Vicky Hellon (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 24 July 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 30 July 2024 | 14:00-16:00 | Bastian Greshake Tzovaras (Citizen science), Fede Nanni (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 30 July 2024 | 14:00-16:00 | Bastian Greshake Tzovaras (Citizen science), Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 31 July 2024 | 14:00-16:00 | Christos Vlahos (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 6 Aug 2024 | 14:00-16:00 | Fede Nanni (REG), Emma Karoune (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 7 Aug 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
