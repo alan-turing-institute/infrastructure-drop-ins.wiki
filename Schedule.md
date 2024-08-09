@@ -19,7 +19,7 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | Tuesday 10 Sept 2024 | 14:00-16:00 | Ryan Chan (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 11 Sept 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 17 Sept 2024 | 14:00-16:00 | Ryan Chan (REG), Kalle Westerling (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 18 Sept 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Wednesday 18 Sept 2024 | 14:00-16:00 | Iain Stenson (REG) - HPC Training Session | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 24 Sept 2024 | 14:00-16:00 | Ryan Chan (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 25 Sept 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 1 October 2024 | 14:00-16:00 | Alexandra Araujo Alvarez (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
