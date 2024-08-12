@@ -6,10 +6,8 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 
 | Date | Time | Who | Where |
 | - | - | - | - |
-| Tuesday 6 Aug 2024 | 14:00-16:00 | Fede Nanni (REG), Emma Karoune (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 7 Aug 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 13 Aug 2024 | 14:00-16:00 | Ryan Chan (REG), Rachael Stickland (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 14 Aug 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 13 Aug 2024 | 14:00-16:00 | Iain Stenson (REG), Rachael Stickland (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Wednesday 14 Aug 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 20 Aug 2024 | 14:00-16:00 | Fede Nanni (REG), Arielle Bennett (PM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 21 Aug 2024 | 14:00-16:00 | Ryan Chan, Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 27 Aug 2024 | 14:00-16:00 | Fede Nanni (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
