@@ -6,12 +6,10 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 
 | Date | Time | Who | Where |
 | - | - | - | - |
-| Tuesday 13 Aug 2024 | 14:00-16:00 | Iain Stenson (REG), Rachael Stickland (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 14 Aug 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 20 Aug 2024 | 14:00-16:00 | Fede Nanni (REG), Arielle Bennett (PM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 21 Aug 2024 | 14:00-16:00 | Ryan Chan, Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 20 Aug 2024 | 14:00-16:00 | Arielle Bennett (PM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Wednesday 21 Aug 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 27 Aug 2024 | 14:00-16:00 | Fede Nanni (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 28 Aug 2024 | 14:00-16:00 | Ryan Chan, Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Wednesday 28 Aug 2024 | 14:00-16:00 | Ryan Chan | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 3 Sept 2024 | 14:00-16:00 | Fede Nanni (REG), Georgia Aitkenhead (Citizen science) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 4 Sept 2024 | 14:00-16:00 | Ryan Chan, Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 10 Sept 2024 | 14:00-16:00 | Ryan Chan (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
