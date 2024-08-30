@@ -6,10 +6,6 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 
 | Date | Time | Who | Where |
 | - | - | - | - |
-| Tuesday 20 Aug 2024 | 14:00-16:00 | Arielle Bennett (PM), Harriet McCann (Skills) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 21 Aug 2024 | 15:00-17:00 | Iain Stenson (REG), Mishka Nemes (Skills) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 27 Aug 2024 | 14:00-16:00 | Fede Nanni (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Wednesday 28 Aug 2024 | 14:00-16:00 | Ryan Chan (REG), Jules Manser (Skills) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 3 Sept 2024 | 14:00-16:00 | Fede Nanni (REG), Georgia Aitkenhead (Citizen science), Anna Bermani (Skills) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 4 Sept 2024 | 14:00-16:00 | Ryan Chan, Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 10 Sept 2024 | 14:00-16:00 | Ryan Chan (REG), TBA (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
