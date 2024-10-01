@@ -8,7 +8,7 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | - | - | - | - |
 | Tuesday 1 October 2024 | 14:00-16:00 | Alexandra Araujo Alvarez (RCM), Denise Bianco (Skills) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 2 October 2024 | 14:00-16:00 | Iain Stenson (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 8 October 2024 | 14:00-16:00 | Fede Nanni (REG), Data wrangler (TBC) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 8 October 2024 | 14:00-16:00 | Fede Nanni (REG), Daniel Delbarre (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 9 October 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 15 October 2024 | 14:00-16:00 | Anne Lee Steele (RCM), Becky Blower-Harris (Skills)  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 16 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
