@@ -14,19 +14,19 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | Wednesday 16 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 22 October 2024 | 14:00-16:00 | Jen Ding (RAM), Data wrangler (TBC) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 23 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 29 October 2024 | 14:00-16:00 | Cassandra Gould Van Praag (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 29 October 2024 | 14:00-16:00 | Fede Nanni (REG), Cassandra Gould Van Praag (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 30 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 5 November 2024 | 14:00-16:00 | Chris Burr (Ethics)  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 5 November 2024 | 14:00-16:00 | Fede Nanni (REG), Chris Burr (Ethics)  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 6 November 2024 | 14:00-16:00 | TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 12 November 2024 | 14:00-16:00 | Sophie Arana (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 12 November 2024 | 14:00-16:00 | Fede Nanni (REG), Sophie Arana (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 13 November 2024 | 14:00-16:00 | TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 19 November 2024 | 14:00-16:00 | Aida Mehonic (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 19 November 2024 | 14:00-16:00 | Fede Nanni (REG), Aida Mehonic (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 20 November 2024 | 14:00-16:00 | TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 26 November 2024 | 14:00-16:00 | Emma Karoune (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 26 November 2024 | 14:00-16:00 | Fede Nanni (REG), Emma Karoune (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 27 November 2024 | 14:00-16:00 | TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 3 December 2024 | 14:00-16:00 | Arielle Bennett (PM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 3 December 2024 | 14:00-16:00 | Fede Nanni (REG), Arielle Bennett (PM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 4 December 2024 | 14:00-16:00 | TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 10 December 2024 | 14:00-16:00 | Data Wrangler | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 10 December 2024 | 14:00-16:00 | Fede Nanni (REG), Data Wrangler | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 11 December 2024 | 14:00-16:00 | TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 17 December 2024 | 14:00-16:00 | TBC  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 18 December 2024 | 14:00-16:00 | TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
