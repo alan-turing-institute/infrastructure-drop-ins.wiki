@@ -12,7 +12,7 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 | Wednesday 9 October 2024 | 14:00-16:00 | Ryan Chan (REG) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 15 October 2024 | 14:00-16:00 | Anne Lee Steele (RCM), Becky Blower-Harris (Skills)  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 16 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 22 October 2024 | 14:00-16:00 | Jen Ding (RAM), Data wrangler (TBC) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+| Tuesday 22 October 2024 | 14:00-16:00 | Jen Ding (RAM), Rachael Stickland (Data wrangler) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 23 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Tuesday 29 October 2024 | 14:00-16:00 | Fede Nanni (REG), Cassandra Gould Van Praag (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
 | Wednesday 30 October 2024 | 14:00-16:00 |TBC | [Zoom](https://mathison.turing.ac.uk/page/3262) |
