@@ -8,7 +8,7 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 
 | Date | Time | Who | Where |
 | - | - | - | - |
-
+| * | * | * | * |
 
 
 
