@@ -4,15 +4,11 @@ To know more about us, read about [the people](https://github.com/alan-turing-in
 
 ## Schedule
 
+**Note**: we have put on hold the drop-in sessions until after the new year. For any urgent issues, do feel free to message one of the [organisers](https://github.com/alan-turing-institute/infrastructure-drop-ins/blob/main/README.md) on Slack, or post in the #askaway channel for general questions or #research-computing channel for anything research computing related.
+
 | Date | Time | Who | Where |
 | - | - | - | - |
-| Tuesday 5 November 2024 | 14:00-16:00 | Fede Nanni (REG), Chris Burr (Ethics)  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 12 November 2024 | 14:00-16:00 | Fede Nanni (REG), Sophie Arana (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 19 November 2024 | 14:00-16:00 | Fede Nanni (REG), Aida Mehonic (RAM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 26 November 2024 | 14:00-16:00 | Fede Nanni (REG), Emma Karoune (RCM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 3 December 2024 | 14:00-16:00 | Fede Nanni (REG), Arielle Bennett (PM) | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 10 December 2024 | 14:00-16:00 | Fede Nanni (REG), Data Wrangler | [Zoom](https://mathison.turing.ac.uk/page/3262) |
-| Tuesday 17 December 2024 | 14:00-16:00 | TBC  | [Zoom](https://mathison.turing.ac.uk/page/3262) |
+
 
 
 
